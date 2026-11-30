@@ -1,0 +1,32 @@
+:root {
+    
+    --background-color: #c6ebd0;
+    --background-low-time-color: #f5b8ad;
+    --surface-color: #ffffff;
+    --chip-color: #efeadf;
+
+    --text-color: #1f2430;
+    --text-secondary-color: #414957;
+    --primary-text-color: #ffffff;
+
+    --primary-color: #3b4cca;
+    --primary-hover-color: #2e3ca3;
+    --danger-color: #9f1d12;
+
+    --border-color: rgba(31, 36, 48, 0.18);
+    --shadow-color: rgba(31, 36, 48, 0.08);
+
+    --primary-text-font: Inter, 'Segoe UI', Roboto, Arial, sans-serif;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    background-color: var(--background-color);
+    color: var(--text-color);
+    font-family: var(--primary-text-font);
+}

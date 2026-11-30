@@ -1,0 +1,19 @@
+.game-over {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.game-over-header {
+    text-align: center;
+}
+
+.game-over-title {
+    margin: 0 0 4px;
+    font-size: 32px;
+}
+
+.game-over-message {
+    margin: 0;
+    color: var(--text-secondary-color);
+}

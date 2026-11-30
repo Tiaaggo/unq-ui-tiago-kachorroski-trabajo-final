@@ -1,0 +1,22 @@
+.game-board {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.game-board-hint {
+    margin: 0;
+    font-size: 18px;
+}
+
+.game-board-letter {
+    display: inline-block;
+    min-width: 32px;
+    padding: 0 8px;
+
+    border-radius: 8px;
+    background-color: var(--primary-color);
+    color: var(--primary-text-color);
+
+    text-align: center;
+}

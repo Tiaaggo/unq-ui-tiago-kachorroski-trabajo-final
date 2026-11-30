@@ -1,0 +1,47 @@
+.timer {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.timer-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+}
+
+.timer-label {
+    margin: 0;
+    font-size: 14px;
+    color: var(--text-secondary-color);
+}
+
+.timer-value {
+    margin: 0;
+    font-size: 40px;
+    font-weight: 700;
+    line-height: 1;
+    font-variant-numeric: tabular-nums;
+}
+
+.timer-bar {
+    height: 8px;
+    overflow: hidden;
+    border-radius: 999px;
+    background-color: var(--border-color);
+}
+
+.timer-bar-fill {
+    height: 100%;
+    border-radius: 999px;
+    background-color: var(--primary-color);
+    transition: width 1s linear, background-color 0.3s ease;
+}
+
+.timer-low .timer-value {
+    color: var(--danger-color);
+}
+
+.timer-low .timer-bar-fill {
+    background-color: var(--danger-color);
+}

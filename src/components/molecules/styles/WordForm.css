@@ -1,0 +1,46 @@
+.word-form {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.word-form-row {
+    display: flex;
+    gap: 8px;
+}
+
+.word-form-input {
+    flex: 1;
+    min-width: 0;
+    height: 44px;
+    padding: 0 16px;
+
+    border: 2px solid var(--border-color);
+    border-radius: 8px;
+    background-color: var(--surface-color);
+    color: var(--text-color);
+
+    font-family: var(--primary-text-font);
+    font-size: 18px;
+}
+
+.word-form-input:focus {
+    outline: none;
+    border-color: var(--primary-color);
+}
+
+.word-form-error-slot {
+    min-height: 44px;
+}
+
+.word-form-error {
+    margin: 0;
+    padding: 10px 16px;
+
+    border-radius: 12px;
+    background-color: var(--danger-color);
+    color: var(--primary-text-color);
+
+    font-size: 14px;
+    font-weight: 500;
+}

@@ -1,0 +1,22 @@
+/* El fondo cambia de verde a rojo cuando falta poco tiempo */
+.page-background {
+    min-height: 100vh;
+    background-color: var(--background-color);
+    transition: background-color 0.6s ease;
+}
+
+.page-background-low-time {
+    background-color: var(--background-low-time-color);
+}
+
+.page {
+    max-width: 640px;
+    margin: 0 auto;
+    padding: 24px 16px 48px;
+}
+
+.page-title {
+    margin: 0 0 24px;
+    font-size: 28px;
+    text-align: center;
+}

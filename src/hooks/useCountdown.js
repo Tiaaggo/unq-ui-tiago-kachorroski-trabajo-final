@@ -5,7 +5,7 @@ const TICK_MS = 200;
 
 const useCountdown = (seconds) => {
     const [timeLeft, setTimeLeft] = useState(seconds);
-    // Momento exacto (en ms) en que se termina el tiempo. null = temporizador detenido
+    // Momento exacto (en ms) en que se termina el tiempo
     const [deadline, setDeadline] = useState(null);
 
     useEffect(() => {
@@ -23,13 +23,13 @@ const useCountdown = (seconds) => {
         return () => clearInterval(interval);
     }, [deadline]);
 
-    // Arranca o reinicia la cuenta desde el valor completo
+    // Arranca o reinicia la cuenta
     const start = () => {
         setTimeLeft(seconds);
         setDeadline(Date.now() + seconds * 1000);
     };
 
-    // Detiene la cuenta y deja el valor inicial (para una partida nueva)
+    // Detiene la cuenta y deja el valor inicial
     const stop = () => {
         setTimeLeft(seconds);
         setDeadline(null);

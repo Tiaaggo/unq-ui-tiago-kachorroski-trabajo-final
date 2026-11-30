@@ -1,4 +1,4 @@
-import { getFirstLetter, getLastLetter, isOnlyLetters } from './utils/wordRules';
+import { getFirstLetter, getLastLetter, isOnlyLetters } from '../utils/wordRules';
 
 export const notFoundMessage = () => 'La palabra no existe.';
 

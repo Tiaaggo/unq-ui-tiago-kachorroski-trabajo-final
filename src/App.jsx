@@ -1,5 +1,7 @@
-function App() {
-    return <h1>Palabras Encadenadas</h1>;
-}
+import GamePage from './components/pages/GamePage';
+
+const App = () => {
+    return <GamePage />;
+};
 
 export default App;
