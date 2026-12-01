@@ -11,7 +11,7 @@ Cómo jugar:
 `git clone https://github.com/Tiaaggo/unq-ui-tiago-kachorroski-trabajo-final`.  
 2- Abrir la terminal en la carpeta clonada y descargar las dependencias utilizando:  
 `npm i` o `npm install`  
-3- Crear un archivo `.env` a la altura de src, copiando el de ejemplo: `.env.example` 
+3- Crear un archivo `.env` a la altura de src, copiando el de ejemplo: `.env.example`. En caso de no hacerlo, el juego no funcionará.
 4- Correr el comando `npm run start` y ya estaria listo para jugarse.  
 5- Abrir el link localhost:5173 para empezar.
 
