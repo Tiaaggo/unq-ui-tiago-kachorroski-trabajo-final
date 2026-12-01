@@ -1,9 +1,6 @@
 import './styles/Timer.css';
 
-
-
-const Timer = ({ timeLeft, totalSeconds, isLow = false }) => {
-    const percentage = (timeLeft / totalSeconds) * 100;
+const Timer = ({ timeLeft, isLow = false }) => {
     const modifier = isLow ? 'timer-low' : '';
 
     return (
@@ -12,9 +9,7 @@ const Timer = ({ timeLeft, totalSeconds, isLow = false }) => {
                 <p className='timer-label'>Tiempo restante</p>
                 <p className='timer-value'>{timeLeft}s</p>
             </div>
-            <div className='timer-bar'>
-                <div className='timer-bar-fill' style={{ width: `${percentage}%` }}></div>
-            </div>
+            <div className='timer-bar' aria-hidden='true' />
         </div>
     );
 };

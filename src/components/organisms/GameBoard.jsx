@@ -11,7 +11,7 @@ const GameBoard = ({ chain, score, timeLeft, turnSeconds, isLowTime, error, isVa
 
     return (
         <section className='game-board'>
-            <Timer timeLeft={timeLeft} totalSeconds={turnSeconds} isLow={isLowTime} />
+            <Timer timeLeft={timeLeft} isLow={isLowTime} />
             <ScoreBoard score={score} wordsCount={chain.length} />
             <p className='game-board-hint'>
                 {isFirstWord
