@@ -4,8 +4,9 @@ import WordForm from '../molecules/WordForm';
 import WordChain from '../molecules/WordChain';
 import { getLastLetter } from '../../utils/wordRules';
 import './styles/GameBoard.css';
+import ButtonGeneric from '../atoms/ButtonGeneric';
 
-const GameBoard = ({ chain, score, timeLeft, turnSeconds, isLowTime, error, isValidating, onSubmitWord }) => {
+const GameBoard = ({ chain, score, timeLeft, turnSeconds, isLowTime, error, isValidating, onSubmitWord, onViewLeaderboard }) => {
     const isFirstWord = chain.length === 0;
     const requiredLetter = isFirstWord ? '' : getLastLetter(chain.at(-1)).toUpperCase();
 
@@ -21,6 +22,9 @@ const GameBoard = ({ chain, score, timeLeft, turnSeconds, isLowTime, error, isVa
             </p>
             <WordForm onSubmit={onSubmitWord} error={error} isValidating={isValidating} />
             <WordChain words={chain} />
+            {isFirstWord && (
+                <ButtonGeneric name='Ver leaderboard' onClick={onViewLeaderboard} className='button-secondary' />
+            )}
         </section>
     );
 };

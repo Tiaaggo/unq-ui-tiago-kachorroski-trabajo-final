@@ -4,7 +4,7 @@ import './styles/WordChain.css';
 const WordChain = ({ words = [] }) => {
     const lastWordRef = useRef(null);
 
-    // Cuando la cadena crece, la lista se desplaza para dejar a la vista la última palabra
+    // Cuando ya se ingresaron muchas palabras la lista baja para mostrar las más recientes
     useEffect(() => {
         lastWordRef.current?.scrollIntoView({ block: 'nearest' });
     }, [words.length]);
